@@ -42,7 +42,7 @@ substitutions:
   _IMAGE_NAME: 'scx-yanhhotel-dev-run-bkk-poc'
   _SERVICE_NAME: 'scx-yanhhotel-dev-run-bkk-cms'
   _SERVICE_ACCOUNT: 'scx-yanhhotel-dev-run-bkk-cms@scx-yanhhotel-dev.iam.gserviceaccount.com'
-  _DB_HOST: 'PENDING_PSC_IP'  # ← รอ IT แจ้ง Cloud SQL PSC endpoint IP
+  _DB_HOST: '10.63.166.2'
 
 options:
   logging: CLOUD_LOGGING_ONLY
